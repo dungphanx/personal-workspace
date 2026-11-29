@@ -2,7 +2,7 @@
 
 # PrintLab
 
-A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-11-28.
+A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-11-30.
 
 ## Architecture
 
@@ -42,16 +42,18 @@ The identity service is product-neutral and is reused by [Evergrove](../evergrov
 | In-product guide and printer setup wizard | Released 2026-11-22 |
 | Remixes and "I made this" posts; filament spool tracking | Released 2026-11-22 |
 | Catalogue seeded from Model Crawler exports, with licences | Released 2026-11-25 (website v0.3.1, API v0.2.0) |
-| Public on existing hosting, with moderation of reported posts | Live since 2026-11-26 (monitoring and backups open) |
+| Public on existing hosting, with moderation of reported posts | Live since 2026-11-26, with uptime alerts and daily backups |
 | Model pages in search and shared previews; phone notifications for finished or failed prints; help when a print fails | Released 2026-11-27 and 2026-11-28 |
+| Step-by-step guides (shorter, picture-first), one guide per filament, Vietnamese and English addresses, first hand-picked collection (Christmas), crawlable library with richer link previews, faster model pictures, favicon | Released 2026-11-28 to 2026-11-29 (website up to v0.14.0) |
 | **Public environment** (single small cloud node, Kubernetes, automatic HTTPS, deploy from released images) | Later, once there are users |
 
 ## Open items
 
 Since 2026-11-28 PrintLab focuses on content (models, guides, learning material, community posts, search) instead of printer control: the printer makers' own apps already handle printing well. Shipped printer features stay and get fixes, but no new work.
 
-- Now: step-by-step guides (US-75), one consistent brand starting with the favicon (TASK-77), search for guides and collections (US-76), email confirmation before community posts (US-41).
-- Next: model collections (US-78), material guides (US-79), community build logs (US-80), richer model pages (US-81), MyMiniFactory models (US-4); monitoring and backups (TASK-42).
+- Now: "Before you print" summary on model pages (US-81, PRD drafted), logo and default share image (TASK-77), structured data and a monthly search figure (US-76), email confirmation before community posts (US-41).
+- Next: more collections edited without a code change (US-78), community build logs (US-80), MyMiniFactory models (US-4).
+- Done since 2026-11-28: guides (US-75), material guides (US-79), monitoring and backups (TASK-42).
 - Later: monthly digest (US-82), content analytics (US-83), the cloud environment. Deferred: user-published parametric models (US-33), the mobile app in the stores (US-43).
 - Closed: the print queue (US-35) and direct printing to closed-firmware printers (US-30).
 

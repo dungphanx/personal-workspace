@@ -2,7 +2,7 @@
 
 # Hollies
 
-A personal self-improvement app: see where your time goes, keep a daily top 3, hold reading, exercise and study habits, and get back on track when a day slips. Snapshot 2026-11-26.
+A personal self-improvement app: see where your time goes, keep a daily top 3, hold reading, exercise and study habits, and get back on track when a day slips. Snapshot 2026-11-30.
 
 - **Stack:** one Flutter codebase for Android, iOS and the web; data stays on the device (no account, no sync yet).
 - **Status:** MVP built; the web app is published and can be installed on a phone's home screen. Native apps have their identifier and real notifications; store builds not started.
@@ -22,7 +22,7 @@ A personal self-improvement app: see where your time goes, keep a daily top 3, h
 
 ## Delivered
 
-Scaffold and local storage, time log, priorities, habits, insights, evening check-in and on-track score, morning section, weekly review, nudges, README with screenshots and an EN/VI user guide, web app named Hollies with its own icon, a round of UX fixes (timer first on Today, edit or delete time entries, edit the running timer, clearer check-in, iPhone status bar, active-tab highlight), counters with a PIN lock, tests in a real browser in CI (2026-11-15 to 2026-11-17). Reliability fixes (multi-step undo, re-check the day on resume, lighter time-log refresh), real app identifier, counters in the score, recovery mode, weight log, what is improving, phone notifications (2026-11-24). Backup and restore (2026-11-26).
+Scaffold and local storage, time log, priorities, habits, insights, evening check-in and on-track score, morning section, weekly review, nudges, README with screenshots and an EN/VI user guide, web app named Hollies with its own icon, a round of UX fixes (timer first on Today, edit or delete time entries, edit the running timer, clearer check-in, iPhone status bar, active-tab highlight), counters with a PIN lock, tests in a real browser in CI (2026-11-15 to 2026-11-17). Reliability fixes (multi-step undo, re-check the day on resume, lighter time-log refresh), real app identifier, counters in the score, recovery mode, weight log, what is improving, phone notifications (2026-11-24). Backup and restore (2026-11-26). Own time and habit categories, choose which categories show on Today, automatic checks green again (2026-11-27 to 2026-11-28).
 
 ## Open items
 
