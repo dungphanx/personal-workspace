@@ -2,7 +2,7 @@
 
 # PrintLab – kế hoạch
 
-Ghi nhận ngày 2026-11-28. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-11-30. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -30,19 +30,17 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P0 | [US-75](https://github.com/dungphanx/personal-workspace/issues/75) Kho hướng dẫn in 3D từng bước trên PrintLab |
-| P0 | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) Thương hiệu thống nhất: favicon, logo, ảnh chia sẻ mặc định |
-| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Máy tìm kiếm tìm thấy và xếp hạng bài hướng dẫn, bộ sưu tập |
+| P0 | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) Ô "Trước khi in" trên trang mô hình: độ khó, thời gian, lượng nhựa, ai đã in (PRD nháp 2026-11-30) |
+| P0 | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) Thương hiệu thống nhất: logo và ảnh chia sẻ mặc định (favicon đã xong) |
+| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Máy tìm kiếm tìm thấy và xếp hạng bài hướng dẫn, bộ sưu tập (sitemap, địa chỉ theo ngôn ngữ, link nội bộ và search console đã xong; còn dữ liệu có cấu trúc và số liệu tìm kiếm hằng tháng) |
 | P1 | [US-41](https://github.com/dungphanx/personal-workspace/issues/41) Tài khoản mới xác nhận email (cần trước bài viết cộng đồng) |
 
 ### Tiếp theo: nội dung và cộng đồng (chưa gắn mốc)
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P1 | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Bộ sưu tập mẫu chọn lọc |
-| P1 | [US-79](https://github.com/dungphanx/personal-workspace/issues/79) Hướng dẫn vật liệu: chọn nhựa gì, in thế nào |
+| P1 | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Bộ sưu tập mẫu chọn lọc (bộ đầu tiên đã chạy: Giáng sinh; còn sửa không cần đổi code) |
 | P1 | [US-80](https://github.com/dungphanx/personal-workspace/issues/80) Người in đăng nhật ký in và mẹo (sau US-41) |
-| P2 | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) Trang mẫu cho biết độ khó và người khác đã in ra sao |
 
 ### [M1 – Môi trường public](https://github.com/dungphanx/personal-workspace/milestone/1)
 
@@ -50,7 +48,7 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 | --- | --- |
 | Đang chạy | [US-66](https://github.com/dungphanx/personal-workspace/issues/66) Public trên hạ tầng đang có, không tốn thêm chi phí hằng tháng (chạy từ 2026-11-26) |
 | P1 | [TASK-3](https://github.com/dungphanx/personal-workspace/issues/3) Tag release cho các thành phần chưa có |
-| P1 | [TASK-42](https://github.com/dungphanx/personal-workspace/issues/42) Theo dõi và backup môi trường public |
+| Xong | [TASK-42](https://github.com/dungphanx/personal-workspace/issues/42) Theo dõi và backup môi trường public (báo khi sập, backup hằng ngày trên hai ổ, đã thử khôi phục) |
 | Xong | [US-67](https://github.com/dungphanx/personal-workspace/issues/67) Chủ sở hữu xem bài bị báo cáo, khôi phục hoặc gỡ |
 | Sau | [US-2](https://github.com/dungphanx/personal-workspace/issues/2) Môi trường cloud, khi đã có người dùng |
 
@@ -74,6 +72,8 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 
 | Trạng thái | Việc |
 | --- | --- |
+| Xong | [US-75](https://github.com/dungphanx/personal-workspace/issues/75) Kho hướng dẫn từng bước, rồi bản ngắn nhiều hình (2026-11-28) |
+| Xong | [US-79](https://github.com/dungphanx/personal-workspace/issues/79) Mỗi loại nhựa một bài: PLA, PETG, TPU, ABS/ASA (2026-11-29) |
 | Xong | [US-29](https://github.com/dungphanx/personal-workspace/issues/29) Xuất mô hình đã tùy chỉnh ra 3MF (website v0.2.0) |
 | Xong | [US-31](https://github.com/dungphanx/personal-workspace/issues/31) Hồ sơ in đã thử theo máy và loại nhựa (website v0.3.0) |
 | Xong | [US-32](https://github.com/dungphanx/personal-workspace/issues/32) Remix và ảnh "Tôi đã in" |

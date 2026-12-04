@@ -2,7 +2,7 @@
 
 # PrintLab – plan
 
-Snapshot 2026-11-28. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-11-30. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -30,19 +30,17 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 | Priority | Item |
 | --- | --- |
-| P0 | [US-75](https://github.com/dungphanx/personal-workspace/issues/75) Step-by-step 3D printing guides on PrintLab |
-| P0 | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) One consistent brand: favicon, logo, default share image |
-| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Search engines find and rank guides and collections |
+| P0 | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) "Before you print" summary on model pages: difficulty, time, filament, who printed it (PRD drafted 2026-11-30) |
+| P0 | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) One consistent brand: logo and default share image (favicon done) |
+| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Search engines find and rank guides and collections (sitemap, language addresses, internal links and search console done; structured data and a monthly search figure left) |
 | P1 | [US-41](https://github.com/dungphanx/personal-workspace/issues/41) New accounts confirm their email (needed before community posts) |
 
 ### Next: content and community (no milestone yet)
 
 | Priority | Item |
 | --- | --- |
-| P1 | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Hand-picked collections of models |
-| P1 | [US-79](https://github.com/dungphanx/personal-workspace/issues/79) Material guides: which filament and how to print it |
+| P1 | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Hand-picked collections of models (first one live: Christmas; editing without a code change left) |
 | P1 | [US-80](https://github.com/dungphanx/personal-workspace/issues/80) Makers publish build logs and tips (after US-41) |
-| P2 | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) Model pages show difficulty and how others printed the model |
 
 ### [M1 – Public environment](https://github.com/dungphanx/personal-workspace/milestone/1)
 
@@ -50,7 +48,7 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 | --- | --- |
 | Live | [US-66](https://github.com/dungphanx/personal-workspace/issues/66) Public on existing hosting at no extra monthly cost (live since 2026-11-26) |
 | P1 | [TASK-3](https://github.com/dungphanx/personal-workspace/issues/3) Tag releases for components that have none |
-| P1 | [TASK-42](https://github.com/dungphanx/personal-workspace/issues/42) Monitor and back up the public environment |
+| Done | [TASK-42](https://github.com/dungphanx/personal-workspace/issues/42) Monitor and back up the public environment (uptime alerts, daily backups on two disks, restore tested) |
 | Done | [US-67](https://github.com/dungphanx/personal-workspace/issues/67) Owner reviews reported posts and restores or removes them |
 | Later | [US-2](https://github.com/dungphanx/personal-workspace/issues/2) Cloud environment, once there are users |
 
@@ -74,6 +72,8 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 | Status | Item |
 | --- | --- |
+| Done | [US-75](https://github.com/dungphanx/personal-workspace/issues/75) Step-by-step guides, then shorter and picture-first (2026-11-28) |
+| Done | [US-79](https://github.com/dungphanx/personal-workspace/issues/79) One guide per filament: PLA, PETG, TPU, ABS/ASA (2026-11-29) |
 | Done | [US-29](https://github.com/dungphanx/personal-workspace/issues/29) Export a customised model as 3MF (website v0.2.0) |
 | Done | [US-31](https://github.com/dungphanx/personal-workspace/issues/31) Tested print profiles per printer and filament (website v0.3.0) |
 | Done | [US-32](https://github.com/dungphanx/personal-workspace/issues/32) Remixes and "I made this" photos |
