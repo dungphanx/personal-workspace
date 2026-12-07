@@ -2,17 +2,17 @@
 
 # Progress overview
 
-Snapshot **2026-11-30**. Details on each product page.
+Snapshot **2026-12-07**. Details on each product page.
 
 ## At a glance
 
 | Product | Stage | Recently done | Open |
 | --- | --- | --- | --- |
-| [PrintLab](../products/printlab/README.md) | Built; public since 2026-11-26; content-first since 2026-11-28 | Step-by-step guides (shorter, picture-first), one guide per filament, Vietnamese and English addresses for search, first hand-picked collection (Christmas), crawlable library with richer link previews, faster model pictures, favicon, search console with sitemap (2026-11-28 to 2026-11-29); before that moderation, model pages in search, print notifications, help when a print fails | "Before you print" summary on model pages (US-81, PRD drafted); logo and default share image; email confirmation; collections the owner edits without a code change; community build logs |
+| [PrintLab](../products/printlab/README.md) | Built; public since 2026-11-26; content-first since 2026-11-28 | "Before you print" summary on model pages, one logo and share image, email confirmation before posting, collections edited without a code change, community build logs, a privacy page and which content brings visitors, a monthly digest (2026-11-30 to 2026-12-02); brand search and answers for AI assistants, catalogue grown to 710 trending models (2026-12-05); a figure cutter with wrist and ankle cuts, Anycubic printers in its list, "All models" in the menu (2026-12-06 to 2026-12-07) | Owner's end-to-end print test of the figure cutter (US-90); design service that creates models on its own (US-89, trial run done); monthly search figure from early January (US-76); MyMiniFactory models (US-4) |
 | [Evergrove](../products/evergrove/README.md) | Working prototype + platform skeleton | Platform: first seven ADRs. Prototype: 3D visits, password reset, directions, real-time with fallback | Choose which codebase carries the product forward; prototype source-control remote |
 | [Kim Quoc](../products/kim-quoc/README.md) | Live | Outside monitor emails the owner when the site is down; before that health check and recovery guide, security headers, DB backups, service pages with FAQ | Phone alert for new bookings; returning customers and warranty follow-up; branch protection; Search Console; first backup restore test |
 | [Hoang Bao Kim](../products/hoang-bao-kim/README.md) | Live | Tab bar fixed, refreshed promo clip, automated worker tests, security headers, quote-form rate limit | Weekly database backup; deposits and balances of confirmed weddings, then profit per wedding; split the worker into modules; QR decision; monthly view of how customers find the site |
-| [Model Crawler](../products/model-crawler/README.md) | Internal tool | Private shared remote, CI checks, export to the PrintLab catalogue, weekly scheduled refresh | Alert when the weekly refresh fails or shrinks; access for MakerWorld files and MyMiniFactory (after PrintLab's public environment) |
+| [Model Crawler](../products/model-crawler/README.md) | Internal tool | Private shared remote, CI checks, export to the PrintLab catalogue, weekly scheduled refresh that follows trending models (2026-12-05) | Alert when the weekly refresh fails or shrinks; access for MakerWorld files and MyMiniFactory (after PrintLab's public environment) |
 | [Hollies](../products/hollies/README.md) | MVP built; web app published | Own time and habit categories, choose which categories show on Today, automatic checks green again (2026-11-27 to 2026-11-28); before that health habits, recovery mode, phone notifications, backup and restore | Store builds; habit targets (owner) |
 
 ## Timeline
@@ -35,11 +35,16 @@ Snapshot **2026-11-30**. Details on each product page.
 | 2026-11-27 | PrintLab: moderation of reported posts, model pages in search and shared previews, phone notifications when a print finishes or fails. New PrintLab content items (US-75 to US-83). Hollies: categories as data |
 | 2026-11-28 | PrintLab turns content-first: help when a print fails, favicon, step-by-step guides then shorter picture-first guides, one address per language, Christmas collection. Hollies: own categories, categories on Today, automatic checks green again |
 | 2026-11-29 | PrintLab: crawlable library and richer link previews, faster model pictures, one guide per filament (PLA, PETG, TPU, ABS/ASA); site verified in a search console with the sitemap submitted |
-| 2026-11-30 | PrintLab: "Before you print" summary for model pages drafted (US-81). This sync |
+| 2026-11-30 | PrintLab: "Before you print" summary on model pages, one logo and share image, list-page data for search, email confirmation before posting or commenting. Design service starts a 48-hour trial run |
+| 2026-12-01 | PrintLab: collections the owner edits without a code change, community build logs, a privacy page and which content brings visitors, a monthly digest; the public-environment items close (US-66, TASK-42, TASK-3) |
+| 2026-12-02 | PrintLab: digest sign-up live; account emails are sent reliably, with a clear message and an alert when one fails |
+| 2026-12-05 | PrintLab: catalogue grows from 108 to 710 trending models; still covers for animated pictures; an About page and answers for AI assistants so people find PrintLab by name. Model Crawler: the weekly refresh follows trending models (US-91) |
+| 2026-12-06 | PrintLab: figure cutter, which cuts a figure into printable parts that glue back together |
+| 2026-12-07 | PrintLab: wrist and ankle cuts (US-92), Anycubic printers in the cutter, "All models" in the menu (website v0.28.0). This sync |
 
 ## Decisions waiting for the owner
 
 1. Evergrove: which codebase carries the product forward (comparison and recommendation on TASK-5: the Node prototype).
-2. PrintLab: approve the "Before you print" summary for model pages (US-81, draft ready); later, timing of the cloud environment once there are users (US-2).
+2. PrintLab: run the end-to-end print test of the figure cutter (US-90); register the site with more search engines and open PrintLab profiles that link back (brand search); later, timing of the cloud environment once there are users (US-2).
 3. Hoang Bao Kim: QR code on business cards.
 4. Hollies: habit targets and study details.

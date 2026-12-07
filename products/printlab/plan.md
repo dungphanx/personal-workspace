@@ -2,7 +2,7 @@
 
 # PrintLab – plan
 
-Snapshot 2026-11-30. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-12-07. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -26,28 +26,20 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 ## Milestones and backlog
 
-### Now: content foundation (no milestone yet)
+### Now: tools and steady content (no milestone yet)
 
 | Priority | Item |
 | --- | --- |
-| P0 | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) "Before you print" summary on model pages: difficulty, time, filament, who printed it (PRD drafted 2026-11-30) |
-| P0 | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) One consistent brand: logo and default share image (favicon done) |
-| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Search engines find and rank guides and collections (sitemap, language addresses, internal links and search console done; structured data and a monthly search figure left) |
-| P1 | [US-41](https://github.com/dungphanx/personal-workspace/issues/41) New accounts confirm their email (needed before community posts) |
-
-### Next: content and community (no milestone yet)
-
-| Priority | Item |
-| --- | --- |
-| P1 | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Hand-picked collections of models (first one live: Christmas; editing without a code change left) |
-| P1 | [US-80](https://github.com/dungphanx/personal-workspace/issues/80) Makers publish build logs and tips (after US-41) |
+| Owner | [US-90](https://github.com/dungphanx/personal-workspace/issues/90) Cut a figure into printable parts that glue back together (released 2026-12-06; waits for the owner's end-to-end print test) |
+| P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) A design service keeps creating and improving printable models on existing hosting, at no cost (48-hour trial done: 41 designs passed the checks) |
+| P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Search engines find and rank guides and collections (all groundwork done; the monthly figure for visits from search is read in early January, then the story closes) |
 
 ### [M1 – Public environment](https://github.com/dungphanx/personal-workspace/milestone/1)
 
 | Priority | Item |
 | --- | --- |
-| Live | [US-66](https://github.com/dungphanx/personal-workspace/issues/66) Public on existing hosting at no extra monthly cost (live since 2026-11-26) |
-| P1 | [TASK-3](https://github.com/dungphanx/personal-workspace/issues/3) Tag releases for components that have none |
+| Done | [US-66](https://github.com/dungphanx/personal-workspace/issues/66) Public on existing hosting at no extra monthly cost (live since 2026-11-26, closed 2026-12-01) |
+| Done | [TASK-3](https://github.com/dungphanx/personal-workspace/issues/3) Tag releases for components that have none (2026-12-01) |
 | Done | [TASK-42](https://github.com/dungphanx/personal-workspace/issues/42) Monitor and back up the public environment (uptime alerts, daily backups on two disks, restore tested) |
 | Done | [US-67](https://github.com/dungphanx/personal-workspace/issues/67) Owner reviews reported posts and restores or removes them |
 | Later | [US-2](https://github.com/dungphanx/personal-workspace/issues/2) Cloud environment, once there are users |
@@ -63,8 +55,6 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 | Priority | Item |
 | --- | --- |
-| Later | [US-82](https://github.com/dungphanx/personal-workspace/issues/82) Monthly digest of new models and guides (email cost to be approved) |
-| Later | [US-83](https://github.com/dungphanx/personal-workspace/issues/83) Owner sees which content brings visitors |
 | Deferred | [US-33](https://github.com/dungphanx/personal-workspace/issues/33) User-published parametric models (richer studio parameters are done) |
 | Deferred | [US-43](https://github.com/dungphanx/personal-workspace/issues/43) Mobile app in the app stores (today the app is mostly printer control) |
 
@@ -72,6 +62,14 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 | Status | Item |
 | --- | --- |
+| Done | [US-92](https://github.com/dungphanx/personal-workspace/issues/92) Wrist and ankle cuts when cutting a figure (2026-12-07) |
+| Done | [US-82](https://github.com/dungphanx/personal-workspace/issues/82) Monthly digest of new models and guides (sign-up live 2026-12-02) |
+| Done | [US-83](https://github.com/dungphanx/personal-workspace/issues/83) Owner sees which content brings visitors, with a privacy page (2026-12-01) |
+| Done | [US-80](https://github.com/dungphanx/personal-workspace/issues/80) Makers publish build logs and tips (2026-12-01) |
+| Done | [US-78](https://github.com/dungphanx/personal-workspace/issues/78) Hand-picked collections, edited without a code change (2026-12-01) |
+| Done | [US-41](https://github.com/dungphanx/personal-workspace/issues/41) New accounts confirm their email before posting (2026-11-30) |
+| Done | [TASK-77](https://github.com/dungphanx/personal-workspace/issues/77) One brand: favicon, logo and default share image (2026-11-30) |
+| Done | [US-81](https://github.com/dungphanx/personal-workspace/issues/81) "Before you print" summary on model pages (2026-11-30) |
 | Done | [US-75](https://github.com/dungphanx/personal-workspace/issues/75) Step-by-step guides, then shorter and picture-first (2026-11-28) |
 | Done | [US-79](https://github.com/dungphanx/personal-workspace/issues/79) One guide per filament: PLA, PETG, TPU, ABS/ASA (2026-11-29) |
 | Done | [US-29](https://github.com/dungphanx/personal-workspace/issues/29) Export a customised model as 3MF (website v0.2.0) |
@@ -94,4 +92,5 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 ## Open decisions
 
 - Whether guides are written only by the owner or also by contributors (owner, US-75)
+- Whether designs from the design service are published automatically or reviewed first (owner, US-89)
 - Timing of the cloud environment (owner, US-2; after there are users)
