@@ -2,7 +2,7 @@
 
 # Model Crawler – kế hoạch
 
-Ghi nhận ngày 2026-12-07. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-12-08. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -34,7 +34,7 @@ Nguồn mô hình in tốt, đều đặn và đúng luật cho PrintLab.
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P1 | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Báo cho chủ sở hữu khi lần cập nhật hằng tuần lỗi hoặc ít hẳn đi |
+| P1 | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Báo cho chủ sở hữu khi lần cập nhật hằng tuần lỗi hoặc ít hẳn đi (đã làm 2026-12-08, đang review) |
 
 ## Rủi ro
 

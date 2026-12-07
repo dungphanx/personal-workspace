@@ -2,7 +2,7 @@
 
 # PrintLab – kế hoạch
 
-Ghi nhận ngày 2026-12-07. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-12-08. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -62,6 +62,8 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 
 | Trạng thái | Việc |
 | --- | --- |
+| Xong | [US-96](https://github.com/dungphanx/personal-workspace/issues/96) Video ngắn hướng dẫn dùng công cụ cắt figure (2026-12-08) |
+| Xong | [US-93](https://github.com/dungphanx/personal-workspace/issues/93) Máy Anycubic trong công cụ cắt figure (2026-12-07) |
 | Xong | [US-92](https://github.com/dungphanx/personal-workspace/issues/92) Cắt ở cổ tay và cổ chân khi cắt figure (2026-12-07) |
 | Xong | [US-82](https://github.com/dungphanx/personal-workspace/issues/82) Email tóm tắt hằng tháng về mẫu và bài mới (mở đăng ký 2026-12-02) |
 | Xong | [US-83](https://github.com/dungphanx/personal-workspace/issues/83) Chủ sở hữu biết nội dung nào mang người đến, kèm trang quyền riêng tư (2026-12-01) |

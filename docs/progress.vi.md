@@ -2,17 +2,17 @@
 
 # Tổng quan tiến độ
 
-Ghi nhận ngày **2026-12-07**. Chi tiết ở trang từng sản phẩm.
+Ghi nhận ngày **2026-12-08**. Chi tiết ở trang từng sản phẩm.
 
 ## Bảng nhanh
 
 | Sản phẩm | Giai đoạn | Mới xong | Còn mở |
 | --- | --- | --- | --- |
-| [PrintLab](../products/printlab/README.vi.md) | Đã có sản phẩm; public từ 2026-11-26; ưu tiên nội dung từ 2026-11-28 | Ô "Trước khi in" trên trang mô hình, một logo và ảnh chia sẻ, xác nhận email trước khi đăng bài, bộ sưu tập sửa không cần đổi code, nhật ký in của cộng đồng, trang quyền riêng tư và số liệu nội dung nào mang khách tới, email tóm tắt hằng tháng (2026-11-30 đến 2026-12-02); tìm thấy khi gõ tên PrintLab và câu trả lời cho trợ lý AI, danh mục tăng lên 710 mẫu thịnh hành (2026-12-05); công cụ cắt figure, có cắt ở cổ tay và cổ chân, thêm máy Anycubic vào danh sách, mục "Tất cả mẫu" trên menu (2026-12-06 đến 2026-12-07) | Chủ sở hữu in thử trọn vẹn với công cụ cắt figure (US-90); dịch vụ tự thiết kế mẫu (US-89, đã chạy thử); số liệu tìm kiếm hằng tháng từ đầu tháng 1 (US-76); mẫu từ MyMiniFactory (US-4) |
+| [PrintLab](../products/printlab/README.vi.md) | Đã có sản phẩm; public từ 2026-11-26; ưu tiên nội dung từ 2026-11-28 | Quên mật khẩu trên website và trong app điện thoại, giới hạn đăng nhập tính đúng từng người truy cập, video một phút hướng dẫn dùng công cụ cắt figure (2026-12-07 đến 2026-12-08); công cụ cắt figure, có cắt ở cổ tay và cổ chân, thêm máy Anycubic vào danh sách, mục "Tất cả mẫu" trên menu (2026-12-06 đến 2026-12-07); tìm thấy khi gõ tên PrintLab và câu trả lời cho trợ lý AI, danh mục tăng lên 710 mẫu thịnh hành (2026-12-05); trước đó ô tóm tắt khi in, một thương hiệu, xác nhận email, bộ sưu tập sửa được, nhật ký in, số liệu nội dung và email tóm tắt hằng tháng (2026-11-30 đến 2026-12-02) | Chủ sở hữu in thử trọn vẹn với công cụ cắt figure (US-90); dịch vụ tự thiết kế mẫu (US-89, đã chạy thử); số liệu tìm kiếm hằng tháng từ đầu tháng 1 (US-76); mẫu từ MyMiniFactory (US-4) |
 | [Evergrove](../products/evergrove/README.vi.md) | Bản thử nghiệm chạy được + khung nền tảng | Nền tảng: 7 ADR đầu tiên. Bản thử nghiệm: đi viếng 3D, đặt lại mật khẩu, đường đi tới mộ, realtime có dự phòng | Chọn codebase nào đi tiếp; đưa bản thử nghiệm lên remote quản lý mã nguồn |
 | [Kim Quốc](../products/kim-quoc/README.vi.md) | Đang chạy thật | Monitor bên ngoài gửi email cho chủ shop khi site sập; trước đó kiểm tra sức khoẻ và hướng dẫn khôi phục, header bảo mật, sao lưu DB, trang dịch vụ kèm hỏi đáp | Báo về điện thoại khi có đơn mới; khách quay lại và nhắc bảo hành; khóa nhánh main; Search Console; thử khôi phục backup lần đầu |
 | [Hoàng Bảo Kim](../products/hoang-bao-kim/README.vi.md) | Đang chạy thật | Sửa thanh tab, clip quảng bá mới, test tự động cho worker, header bảo mật, giới hạn gửi form báo giá | Sao lưu cơ sở dữ liệu hằng tuần; tiền cọc và số còn nợ của tiệc đã chốt, sau đó lãi từng tiệc; tách worker thành module; quyết định mã QR; mỗi tháng xem khách tìm thấy site qua đâu |
-| [Model Crawler](../products/model-crawler/README.vi.md) | Công cụ nội bộ | Remote chung private, CI kiểm tra, xuất dữ liệu cho danh mục PrintLab, làm mới hằng tuần theo lịch và theo mẫu thịnh hành (2026-12-05) | Báo khi lần cập nhật hằng tuần lỗi hoặc ít hẳn đi; quyền tải file MakerWorld và MyMiniFactory (sau môi trường public của PrintLab) |
+| [Model Crawler](../products/model-crawler/README.vi.md) | Công cụ nội bộ | Remote chung private, CI kiểm tra, xuất dữ liệu cho danh mục PrintLab, làm mới hằng tuần theo lịch và theo mẫu thịnh hành (2026-12-05) | Báo khi lần cập nhật hằng tuần lỗi hoặc ít hẳn đi (đã làm, đang review); quyền tải file MakerWorld và MyMiniFactory (sau môi trường public của PrintLab) |
 | [Hollies](../products/hollies/README.vi.md) | Đã có MVP; web app đã phát hành | Tự tạo nhóm thời gian và thói quen, chọn nhóm hiện trên Hôm nay, kiểm tra tự động xanh trở lại (2026-11-27 đến 2026-11-28); trước đó thói quen sức khoẻ, chế độ phục hồi, thông báo trên điện thoại, sao lưu và khôi phục | Bản lên kho; mục tiêu thói quen (chủ sở hữu) |
 
 ## Dòng thời gian
@@ -40,11 +40,12 @@ Ghi nhận ngày **2026-12-07**. Chi tiết ở trang từng sản phẩm.
 | 2026-12-02 | PrintLab: mở đăng ký nhận email tóm tắt; email tài khoản gửi ổn định, báo rõ và cảnh báo khi gửi lỗi |
 | 2026-12-05 | PrintLab: danh mục tăng từ 108 lên 710 mẫu thịnh hành; ảnh bìa động hiển thị thành ảnh tĩnh; trang Giới thiệu và câu trả lời cho trợ lý AI để người ta tìm thấy PrintLab theo tên. Model Crawler: đợt cập nhật hằng tuần theo mẫu thịnh hành (US-91) |
 | 2026-12-06 | PrintLab: công cụ cắt figure thành các phần in được rồi dán lại |
-| 2026-12-07 | PrintLab: cắt ở cổ tay và cổ chân (US-92), máy Anycubic trong công cụ cắt, mục "Tất cả mẫu" trên menu (website v0.28.0). Lần đồng bộ này |
+| 2026-12-07 | PrintLab: cắt ở cổ tay và cổ chân (US-92), máy Anycubic trong công cụ cắt (US-93), mục "Tất cả mẫu" trên menu; quên mật khẩu trên website và trong app điện thoại; giới hạn đăng nhập tính riêng từng người truy cập (website v0.30.0, bản app điện thoại đầu tiên) |
+| 2026-12-08 | PrintLab: video một phút hướng dẫn dùng công cụ cắt figure, tiếng Việt có lồng tiếng và tiếng Anh có phụ đề, nằm trong hướng dẫn cắt figure (US-96, website v0.31.0). Model Crawler: báo khi lần cập nhật hằng tuần lỗi hoặc ít hẳn đi, đã làm và đang review (MONITOR-63). Lần đồng bộ này |
 
 ## Quyết định chờ chủ sở hữu
 
 1. Evergrove: codebase nào đi tiếp (so sánh và đề xuất ở TASK-5: bản thử nghiệm Node).
-2. PrintLab: in thử trọn vẹn với công cụ cắt figure (US-90); đăng ký site với thêm công cụ tìm kiếm và mở các trang hồ sơ PrintLab có link về (tìm theo tên); sau này, thời điểm làm môi trường cloud khi đã có người dùng (US-2).
+2. PrintLab: in thử trọn vẹn với công cụ cắt figure (US-90); thử "quên mật khẩu" một lần với tài khoản của mình; đăng ký site với thêm công cụ tìm kiếm và mở các trang hồ sơ PrintLab có link về (tìm theo tên); sau này, thời điểm làm môi trường cloud khi đã có người dùng (US-2).
 3. Hoàng Bảo Kim: có thêm mã QR vào danh thiếp không.
 4. Hollies: mục tiêu thói quen và thông tin việc học.
