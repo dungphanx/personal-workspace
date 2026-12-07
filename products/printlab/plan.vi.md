@@ -30,7 +30,7 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P0 | [US-90](https://github.com/dungphanx/personal-workspace/issues/90) Cắt figure thành các phần in được rồi dán lại (đã ra 2026-12-06; chờ chủ sở hữu in thử trọn vẹn) |
+| Chủ sở hữu | [US-90](https://github.com/dungphanx/personal-workspace/issues/90) Cắt figure thành các phần in được rồi dán lại (đã ra 2026-12-06; chờ chủ sở hữu in thử trọn vẹn) |
 | P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) Dịch vụ liên tục tự thiết kế và cải tiến mẫu in trên hạ tầng đang có, không tốn phí (đã chạy thử 48 giờ: 41 mẫu qua kiểm tra) |
 | P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Máy tìm kiếm tìm thấy và xếp hạng bài hướng dẫn, bộ sưu tập (phần nền đã xong; đầu tháng 1 đọc số liệu lượt khách từ tìm kiếm rồi đóng) |
 
