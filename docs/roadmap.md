@@ -2,7 +2,7 @@
 
 # Roadmap
 
-Snapshot 2026-12-07. Now = in progress or next up; Next = after Now lands; Later = needs a decision or a dependency first. Requirements live in the linked issues; per-product order is in each `products/<product>/plan.md`; live priority and status are on an internal board (private).
+Snapshot 2026-12-08. Now = in progress or next up; Next = after Now lands; Later = needs a decision or a dependency first. Requirements live in the linked issues; per-product order is in each `products/<product>/plan.md`; live priority and status are on an internal board (private).
 
 ## Now
 

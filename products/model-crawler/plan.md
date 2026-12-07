@@ -2,7 +2,7 @@
 
 # Model Crawler – plan
 
-Snapshot 2026-12-07. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-12-08. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -34,7 +34,7 @@ A steady, rule-abiding feed of great printable models into PrintLab.
 
 | Priority | Item |
 | --- | --- |
-| P1 | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Alert the owner when the weekly refresh fails or shrinks |
+| P1 | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Alert the owner when the weekly refresh fails or shrinks (built 2026-12-08, in review) |
 
 ## Risks
 

@@ -2,7 +2,7 @@
 
 # PrintLab – plan
 
-Snapshot 2026-12-07. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-12-08. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -62,6 +62,8 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 
 | Status | Item |
 | --- | --- |
+| Done | [US-96](https://github.com/dungphanx/personal-workspace/issues/96) A short video on how to use the figure cutter (2026-12-08) |
+| Done | [US-93](https://github.com/dungphanx/personal-workspace/issues/93) Anycubic printers in the figure cutter (2026-12-07) |
 | Done | [US-92](https://github.com/dungphanx/personal-workspace/issues/92) Wrist and ankle cuts when cutting a figure (2026-12-07) |
 | Done | [US-82](https://github.com/dungphanx/personal-workspace/issues/82) Monthly digest of new models and guides (sign-up live 2026-12-02) |
 | Done | [US-83](https://github.com/dungphanx/personal-workspace/issues/83) Owner sees which content brings visitors, with a privacy page (2026-12-01) |
