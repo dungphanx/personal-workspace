@@ -34,7 +34,7 @@ A steady, rule-abiding feed of great printable models into PrintLab.
 
 | Priority | Item |
 | --- | --- |
-| P1 | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Alert the owner when the weekly refresh fails or shrinks (built 2026-12-08, in review) |
+| Done | [MONITOR-63](https://github.com/dungphanx/personal-workspace/issues/63) Alert the owner when the weekly refresh fails or shrinks (2026-12-08) |
 
 ## Risks
 

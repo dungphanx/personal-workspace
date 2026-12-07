@@ -12,7 +12,7 @@ Snapshot **2026-12-08**. Details on each product page.
 | [Evergrove](../products/evergrove/README.md) | Working prototype + platform skeleton | Platform: first seven ADRs. Prototype: 3D visits, password reset, directions, real-time with fallback | Choose which codebase carries the product forward; prototype source-control remote |
 | [Kim Quoc](../products/kim-quoc/README.md) | Live | Outside monitor emails the owner when the site is down; before that health check and recovery guide, security headers, DB backups, service pages with FAQ | Phone alert for new bookings; returning customers and warranty follow-up; branch protection; Search Console; first backup restore test |
 | [Hoang Bao Kim](../products/hoang-bao-kim/README.md) | Live | Tab bar fixed, refreshed promo clip, automated worker tests, security headers, quote-form rate limit | Weekly database backup; deposits and balances of confirmed weddings, then profit per wedding; split the worker into modules; QR decision; monthly view of how customers find the site |
-| [Model Crawler](../products/model-crawler/README.md) | Internal tool | Private shared remote, CI checks, export to the PrintLab catalogue, weekly scheduled refresh that follows trending models (2026-12-05) | Alert when the weekly refresh fails or shrinks (built, in review); access for MakerWorld files and MyMiniFactory (after PrintLab's public environment) |
+| [Model Crawler](../products/model-crawler/README.md) | Internal tool | Private shared remote, CI checks, export to the PrintLab catalogue, weekly scheduled refresh that follows trending models (2026-12-05), a daily alert when that refresh fails or shrinks (2026-12-08) | Access for MakerWorld files and MyMiniFactory (after PrintLab's public environment) |
 | [Hollies](../products/hollies/README.md) | MVP built; web app published | Own time and habit categories, choose which categories show on Today, automatic checks green again (2026-11-27 to 2026-11-28); before that health habits, recovery mode, phone notifications, backup and restore | Store builds; habit targets (owner) |
 
 ## Timeline
@@ -41,7 +41,7 @@ Snapshot **2026-12-08**. Details on each product page.
 | 2026-12-05 | PrintLab: catalogue grows from 108 to 710 trending models; still covers for animated pictures; an About page and answers for AI assistants so people find PrintLab by name. Model Crawler: the weekly refresh follows trending models (US-91) |
 | 2026-12-06 | PrintLab: figure cutter, which cuts a figure into printable parts that glue back together |
 | 2026-12-07 | PrintLab: wrist and ankle cuts (US-92), Anycubic printers in the cutter (US-93), "All models" in the menu; forgot password on the website and in the mobile app; sign-in limits count each visitor separately (website v0.30.0, first mobile app release) |
-| 2026-12-08 | PrintLab: a one-minute video on how to use the figure cutter, Vietnamese with a voice-over and English with captions, on the cutter guide (US-96, website v0.31.0). Model Crawler: alert when the weekly refresh fails or shrinks, built and in review (MONITOR-63). This sync |
+| 2026-12-08 | PrintLab: a one-minute video on how to use the figure cutter, Vietnamese with a voice-over and English with captions, on the cutter guide (US-96, website v0.31.0). Model Crawler: a daily check alerts the owner when the weekly refresh fails or shrinks (MONITOR-63). This sync |
 
 ## Decisions waiting for the owner
 
