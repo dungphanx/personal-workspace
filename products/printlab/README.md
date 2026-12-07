@@ -2,7 +2,7 @@
 
 # PrintLab
 
-A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-11-30.
+A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-12-07.
 
 ## Architecture
 
@@ -45,16 +45,20 @@ The identity service is product-neutral and is reused by [Evergrove](../evergrov
 | Public on existing hosting, with moderation of reported posts | Live since 2026-11-26, with uptime alerts and daily backups |
 | Model pages in search and shared previews; phone notifications for finished or failed prints; help when a print fails | Released 2026-11-27 and 2026-11-28 |
 | Step-by-step guides (shorter, picture-first), one guide per filament, Vietnamese and English addresses, first hand-picked collection (Christmas), crawlable library with richer link previews, faster model pictures, favicon | Released 2026-11-28 to 2026-11-29 (website up to v0.14.0) |
+| "Before you print" summary on model pages; one logo and share image; list-page data for search; email confirmation before posting | Released 2026-11-30 (website up to v0.18.0) |
+| Collections the owner edits without a code change; community build logs; privacy page and which content brings visitors; monthly digest; reliable account emails | Released 2026-12-01 to 2026-12-02 (website up to v0.23.0) |
+| About page and answers for AI assistants, so people find PrintLab by name; still covers for animated pictures; catalogue grown to 710 trending models | Released 2026-12-05 (website v0.24.0) |
+| Figure cutter: cuts a figure into printable parts that glue back together, with wrist and ankle cuts and Anycubic printers; "All models" in the menu | Released 2026-12-06 to 2026-12-07 (website up to v0.28.0) |
 | **Public environment** (single small cloud node, Kubernetes, automatic HTTPS, deploy from released images) | Later, once there are users |
 
 ## Open items
 
 Since 2026-11-28 PrintLab focuses on content (models, guides, learning material, community posts, search) instead of printer control: the printer makers' own apps already handle printing well. Shipped printer features stay and get fixes, but no new work.
 
-- Now: "Before you print" summary on model pages (US-81, PRD drafted), logo and default share image (TASK-77), structured data and a monthly search figure (US-76), email confirmation before community posts (US-41).
-- Next: more collections edited without a code change (US-78), community build logs (US-80), MyMiniFactory models (US-4).
-- Done since 2026-11-28: guides (US-75), material guides (US-79), monitoring and backups (TASK-42).
-- Later: monthly digest (US-82), content analytics (US-83), the cloud environment. Deferred: user-published parametric models (US-33), the mobile app in the stores (US-43).
+- Now: the owner's end-to-end print test of the figure cutter (US-90); a design service that keeps creating and improving printable models on existing hosting (US-89, 48-hour trial done); the monthly figure for visits from search, readable from early January (US-76).
+- Next: MyMiniFactory models (US-4).
+- Done since 2026-11-30: "Before you print" summary (US-81), one brand (TASK-77), email confirmation (US-41), collections edited without a code change (US-78), build logs (US-80), which content brings visitors (US-83), monthly digest (US-82), wrist and ankle cuts (US-92); the public-environment items (US-66, TASK-42, TASK-3).
+- Later: the cloud environment. Deferred: user-published parametric models (US-33), the mobile app in the stores (US-43).
 - Closed: the print queue (US-35) and direct printing to closed-firmware printers (US-30).
 
 Plan and prioritised backlog: [plan.md](plan.md).

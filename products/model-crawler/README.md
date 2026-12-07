@@ -2,7 +2,7 @@
 
 # Model Crawler
 
-An internal tool that collects popular and unusual 3D-printing models to seed the [PrintLab](../printlab/README.md) catalogue. Python, no browser, results in SQLite with JSON/CSV export. Snapshot 2026-11-26.
+An internal tool that collects popular and unusual 3D-printing models to seed the [PrintLab](../printlab/README.md) catalogue. Python, no browser, results in SQLite with JSON/CSV export. Snapshot 2026-12-07.
 
 ## Sources
 
@@ -13,7 +13,7 @@ An internal tool that collects popular and unusual 3D-printing models to seed th
 | MyMiniFactory | Needs an API key | Needs OAuth | |
 | Cults3D | Not done | Many paid models | Blocks plain HTTP clients |
 
-Delivered: private shared remote with pull-request review (2026-11-24); CI checks on every pull request, export for the PrintLab catalogue with licences, and a weekly scheduled refresh that counts new, changed and unchanged models and retires models no longer listed (2026-11-25).
+Delivered: private shared remote with pull-request review (2026-11-24); CI checks on every pull request, export for the PrintLab catalogue with licences, and a weekly scheduled refresh that counts new, changed and unchanged models and retires models no longer listed (2026-11-25); since 2026-12-05 the weekly refresh follows trending models, and models that leave the trend expire (US-91).
 
 Rules: public data only, free models only, rate-limited, no paywall bypass, no redistribution.
 

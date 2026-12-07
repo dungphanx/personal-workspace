@@ -2,7 +2,7 @@
 
 # PrintLab
 
-Nền tảng cho người dùng máy in 3D: thư viện mô hình tham số, xem trước và tùy chỉnh 3D, tải STL, sinh G-code, in qua USB hoặc mạng, tài khoản, chia sẻ, bình luận, gắn sao và danh mục mô hình phổ biến. Ghi nhận ngày 2026-11-30.
+Nền tảng cho người dùng máy in 3D: thư viện mô hình tham số, xem trước và tùy chỉnh 3D, tải STL, sinh G-code, in qua USB hoặc mạng, tài khoản, chia sẻ, bình luận, gắn sao và danh mục mô hình phổ biến. Ghi nhận ngày 2026-12-07.
 
 ## Kiến trúc
 
@@ -45,16 +45,20 @@ Dịch vụ danh tính không gắn với sản phẩm nào và được [Evergr
 | Public trên hạ tầng đang có, kèm kiểm duyệt bài bị báo cáo | Chạy từ 2026-11-26, có báo khi sập và backup hằng ngày |
 | Trang mô hình trên tìm kiếm và ảnh xem trước khi chia sẻ; báo về điện thoại khi bản in xong hoặc lỗi; hỗ trợ khi bản in lỗi | Released 2026-11-27 và 2026-11-28 |
 | Kho hướng dẫn từng bước (ngắn, nhiều hình), mỗi loại nhựa một bài, địa chỉ tiếng Việt và tiếng Anh, bộ sưu tập chọn tay đầu tiên (Giáng sinh), thư viện cho máy tìm kiếm đọc được và ảnh xem trước link đẹp hơn, ảnh mô hình nhanh hơn, favicon | Released 2026-11-28 đến 2026-11-29 (website tới v0.14.0) |
+| Ô "Trước khi in" trên trang mô hình; một logo và ảnh chia sẻ; dữ liệu trang danh sách cho tìm kiếm; xác nhận email trước khi đăng bài | Released 2026-11-30 (website tới v0.18.0) |
+| Bộ sưu tập chủ sở hữu tự sửa không cần đổi code; nhật ký in của cộng đồng; trang quyền riêng tư và số liệu nội dung nào mang khách tới; email tóm tắt hằng tháng; email tài khoản gửi ổn định | Released 2026-12-01 đến 2026-12-02 (website tới v0.23.0) |
+| Trang Giới thiệu và câu trả lời cho trợ lý AI để người ta tìm thấy PrintLab theo tên; ảnh bìa động thành ảnh tĩnh; danh mục tăng lên 710 mẫu thịnh hành | Released 2026-12-05 (website v0.24.0) |
+| Công cụ cắt figure thành các phần in được rồi dán lại, có cắt ở cổ tay, cổ chân và máy Anycubic; mục "Tất cả mẫu" trên menu | Released 2026-12-06 đến 2026-12-07 (website tới v0.28.0) |
 | **Môi trường public** (một node cloud nhỏ, Kubernetes, HTTPS tự động, deploy từ image đã release) | Sau này, khi đã có người dùng |
 
 ## Việc còn mở
 
 Từ 2026-11-28 PrintLab tập trung vào nội dung (mẫu, hướng dẫn, kiến thức, bài viết cộng đồng, tìm kiếm) thay vì điều khiển máy in, vì app của các hãng máy in đã làm việc in rất tốt. Tính năng máy in đã ra vẫn giữ và được sửa lỗi, nhưng không làm thêm.
 
-- Bây giờ: ô "Trước khi in" trên trang mô hình (US-81, đã có PRD nháp), logo và ảnh chia sẻ mặc định (TASK-77), dữ liệu có cấu trúc và số liệu tìm kiếm hằng tháng (US-76), xác nhận email trước khi viết bài cộng đồng (US-41).
-- Tiếp theo: thêm bộ sưu tập, sửa không cần đổi code (US-78), nhật ký in của cộng đồng (US-80), mẫu từ MyMiniFactory (US-4).
-- Đã xong từ 2026-11-28: kho hướng dẫn (US-75), hướng dẫn vật liệu (US-79), giám sát và sao lưu (TASK-42).
-- Sau này: email tóm tắt hằng tháng (US-82), thống kê nội dung (US-83), môi trường cloud. Hoãn: người dùng đăng mẫu tham số (US-33), app mobile trên kho ứng dụng (US-43).
+- Bây giờ: chủ sở hữu in thử trọn vẹn với công cụ cắt figure (US-90); dịch vụ liên tục tự thiết kế và cải tiến mẫu in trên hạ tầng đang có (US-89, đã chạy thử 48 giờ); số liệu lượt khách từ tìm kiếm hằng tháng, đọc được từ đầu tháng 1 (US-76).
+- Tiếp theo: mẫu từ MyMiniFactory (US-4).
+- Đã xong từ 2026-11-30: ô "Trước khi in" (US-81), một thương hiệu thống nhất (TASK-77), xác nhận email (US-41), bộ sưu tập sửa không cần đổi code (US-78), nhật ký in (US-80), nội dung nào mang khách tới (US-83), email tóm tắt hằng tháng (US-82), cắt ở cổ tay và cổ chân (US-92); các việc môi trường public (US-66, TASK-42, TASK-3).
+- Sau này: môi trường cloud. Hoãn: người dùng đăng mẫu tham số (US-33), app mobile trên kho ứng dụng (US-43).
 - Đã đóng: hàng đợi in (US-35) và in thẳng tới máy firmware đóng (US-30).
 
 Kế hoạch và backlog có ưu tiên: [plan.vi.md](plan.vi.md).
