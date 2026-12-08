@@ -2,7 +2,7 @@
 
 # Hoang Bao Kim – plan
 
-Snapshot 2026-11-26. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-12-08. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -42,9 +42,9 @@ Added on 2026-11-26 after reviewing the back office and its data.
 | Priority | Item |
 | --- | --- |
 | P1 | [TASK-59](https://github.com/dungphanx/personal-workspace/issues/59) Weekly database backup and a restore test |
-| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Deposits and balances of confirmed weddings on one calendar |
-| P2 | [US-61](https://github.com/dungphanx/personal-workspace/issues/61) Profit of each wedding and each month (after US-60) |
-| P2 | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Split the worker into modules; stop committing generated pages (before US-60 if possible) |
+| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Deposits and balances of confirmed weddings on one calendar (merged 2026-12-08; check on real data pending) |
+| P2 | [US-61](https://github.com/dungphanx/personal-workspace/issues/61) Profit of each wedding and each month (after US-60; plan written 2026-12-08) |
+| Done | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Split the worker into modules; stop committing generated pages (merged 2026-12-08) |
 
 ## Risks
 
