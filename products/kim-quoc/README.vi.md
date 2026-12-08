@@ -23,8 +23,9 @@ Quy trình làm việc, hai hotline + Facebook, đổi tên thành Kim Quốc, �
 
 - Khóa nhánh main của repo code.
 - Gửi sitemap lên Google Search Console; làm mới preview đã cache trên mạng xã hội.
-- Báo về điện thoại mỗi khi có đơn mới (US-57): đã làm xong, đang review (2026-12-08).
-- Lịch sử khách quay lại và bảo hành sắp hết hạn (US-58): đã làm xong, đang review (2026-12-08).
+- Báo về điện thoại mỗi khi có đơn mới (US-57): đã lên bản chạy thật ngày 2026-12-08; chủ shop bật và thử trên điện thoại thật.
+- Lịch sử khách quay lại và bảo hành sắp hết hạn (US-58): đã lên bản chạy thật ngày 2026-12-08; chủ shop kiểm tra với đơn thật.
+- Khách đến từ đâu và liên hệ bằng cách nào (US-105): đã làm xong, đang review (2026-12-08).
 - Thử khôi phục bản sao lưu DB lần đầu (2026-12-15).
 
 Kế hoạch và backlog có ưu tiên: [plan.vi.md](plan.vi.md).
