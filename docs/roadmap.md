@@ -20,7 +20,7 @@ Snapshot 2026-12-08. Now = in progress or next up; Next = after Now lands; Later
 | PrintLab | [US-4](https://github.com/dungphanx/personal-workspace/issues/4) MyMiniFactory catalogue |
 | Evergrove | [US-44](https://github.com/dungphanx/personal-workspace/issues/44) Stable, always-on address; [TASK-6](https://github.com/dungphanx/personal-workspace/issues/6) prototype under a source-control remote; [US-7](https://github.com/dungphanx/personal-workspace/issues/7) Google / verified-email sign-in |
 | Kim Quoc | [MONITOR-45](https://github.com/dungphanx/personal-workspace/issues/45) First restore test of the database backups (2026-12-15) |
-| Hoang Bao Kim | [US-47](https://github.com/dungphanx/personal-workspace/issues/47) Monthly view of how customers find the site and get in touch |
+| Hoang Bao Kim | [US-47](https://github.com/dungphanx/personal-workspace/issues/47) Search Console setup for the monthly view (owner); by-month view merged, live on 2026-12-12 |
 
 ## Later
 
@@ -30,5 +30,4 @@ Snapshot 2026-12-08. Now = in progress or next up; Next = after Now lands; Later
 | PrintLab | [US-33](https://github.com/dungphanx/personal-workspace/issues/33) user-published parametric models; [US-43](https://github.com/dungphanx/personal-workspace/issues/43) mobile app in the app stores (both deferred) | Content work live; the app needs content value first |
 | Model Crawler | MakerWorld files and MyMiniFactory access | MyMiniFactory OAuth app registered (PrintLab US-4) |
 | Evergrove | [US-8](https://github.com/dungphanx/personal-workspace/issues/8) Grave records and reservations on the platform, [TASK-9](https://github.com/dungphanx/personal-workspace/issues/9) web and mobile apps | Codebase decision |
-| Hoang Bao Kim | [TASK-18](https://github.com/dungphanx/personal-workspace/issues/18) QR on cards | Owner decision |
 | Hollies | Confirmed habit targets and study details | Owner decision |

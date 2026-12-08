@@ -37,8 +37,9 @@ Added on 2026-11-26 after reviewing the back office.
 
 | Priority | Item |
 | --- | --- |
-| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Phone notification for every new booking (in review, 2026-12-08) |
-| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Returning customers' history and warranties that end soon (in review, 2026-12-08) |
+| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Phone notification for every new booking (live 2026-12-08; owner test on real phones) |
+| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Returning customers' history and warranties that end soon (live 2026-12-08) |
+| P2 | [US-105](https://github.com/dungphanx/personal-workspace/issues/105) Where customers come from and how they get in touch (in review, 2026-12-08) |
 
 ## Risks
 

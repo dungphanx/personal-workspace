@@ -37,8 +37,9 @@ Thêm ngày 2026-11-26 sau khi rà trang quản trị.
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Báo về điện thoại mỗi khi có đơn mới (đang review, 2026-12-08) |
-| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Lịch sử khách quay lại và bảo hành sắp hết hạn (đang review, 2026-12-08) |
+| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Báo về điện thoại mỗi khi có đơn mới (lên bản chạy thật 2026-12-08; chủ shop thử trên điện thoại thật) |
+| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Lịch sử khách quay lại và bảo hành sắp hết hạn (lên bản chạy thật 2026-12-08) |
+| P2 | [US-105](https://github.com/dungphanx/personal-workspace/issues/105) Khách đến từ đâu và liên hệ bằng cách nào (đang review, 2026-12-08) |
 
 ## Rủi ro
 

@@ -20,7 +20,7 @@ Ghi nhận ngày 2026-12-08. Bây giờ = đang làm hoặc làm ngay; Tiếp th
 | PrintLab | [US-4](https://github.com/dungphanx/personal-workspace/issues/4) danh mục MyMiniFactory |
 | Evergrove | [US-44](https://github.com/dungphanx/personal-workspace/issues/44) Địa chỉ ổn định, chạy liên tục; [TASK-6](https://github.com/dungphanx/personal-workspace/issues/6) đưa bản thử nghiệm lên remote quản lý mã nguồn; [US-7](https://github.com/dungphanx/personal-workspace/issues/7) Đăng nhập Google / email đã xác minh |
 | Kim Quốc | [MONITOR-45](https://github.com/dungphanx/personal-workspace/issues/45) Thử khôi phục bản sao lưu DB lần đầu (2026-12-15) |
-| Hoàng Bảo Kim | [US-47](https://github.com/dungphanx/personal-workspace/issues/47) Báo cáo hằng tháng khách tìm đến site và liên hệ thế nào |
+| Hoàng Bảo Kim | [US-47](https://github.com/dungphanx/personal-workspace/issues/47) Cài Search Console cho báo cáo hằng tháng (chủ làm); phần xem theo tháng đã merge, lên bản chạy thật 2026-12-12 |
 
 ## Sau này
 
@@ -30,5 +30,4 @@ Ghi nhận ngày 2026-12-08. Bây giờ = đang làm hoặc làm ngay; Tiếp th
 | PrintLab | [US-33](https://github.com/dungphanx/personal-workspace/issues/33) người dùng đăng mẫu tham số; [US-43](https://github.com/dungphanx/personal-workspace/issues/43) app mobile trên kho ứng dụng (cả hai hoãn) | Phần nội dung đã chạy; app cần có giá trị nội dung trước |
 | Model Crawler | Quyền tải file MakerWorld và MyMiniFactory | Đăng ký OAuth app MyMiniFactory (PrintLab US-4) |
 | Evergrove | [US-8](https://github.com/dungphanx/personal-workspace/issues/8) Hồ sơ mộ và giữ chỗ trên nền tảng, [TASK-9](https://github.com/dungphanx/personal-workspace/issues/9) web và mobile | Quyết định codebase |
-| Hoàng Bảo Kim | [TASK-18](https://github.com/dungphanx/personal-workspace/issues/18) QR trên danh thiếp | Chủ quyết |
 | Hollies | Xác nhận mục tiêu thói quen và thông tin việc học | Chủ quyết |

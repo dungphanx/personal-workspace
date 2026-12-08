@@ -23,9 +23,9 @@ Redesign, SEO, labor tracking, business cards, own domain, landscape share image
 
 ## Open items
 
-- Decide whether business cards get a QR code.
-- Monthly view of how customers find the site and get in touch (US-47).
+- QR code on business cards (TASK-18): owner said yes; built, in review (2026-12-08).
+- Monthly view of how customers find the site and get in touch (US-47): by-month view merged (2026-12-08), live on 2026-12-12; Search Console setup stays with the owner.
 - Weekly database backup and a restore test (TASK-59).
-- Deposits and balances of confirmed weddings on one calendar (US-60) and the worker split into modules (TASK-62): both merged on 2026-12-08 and going live when automatic deploys resume on 2026-12-12; then a first check of US-60 on real data. Then profit per wedding and per month (US-61, plan written 2026-12-08).
+- Deposits and balances of confirmed weddings on one calendar (US-60) and the worker split into modules (TASK-62): both merged on 2026-12-08 and going live when automatic deploys resume on 2026-12-12; then a first check of US-60 on real data. Profit per wedding and per month (US-61) also merged on 2026-12-08 and goes live with them.
 
 Plan and prioritised backlog: [plan.md](plan.md).

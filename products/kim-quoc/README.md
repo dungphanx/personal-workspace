@@ -23,8 +23,9 @@ Working process, two hotlines + Facebook, rename to Kim Quoc, one-time-code logi
 
 - Protect the main branch of the code repository.
 - Submit the sitemap to Google Search Console; refresh cached social previews.
-- Phone notification for every new booking (US-57): built, in review (2026-12-08).
-- Returning customers' history and warranties that end soon (US-58): built, in review (2026-12-08).
+- Phone notification for every new booking (US-57): live since 2026-12-08; the owner turns it on and tests it on the real phones.
+- Returning customers' history and warranties that end soon (US-58): live since 2026-12-08; owner check with real orders.
+- Where customers come from and how they get in touch (US-105): built, in review (2026-12-08).
 - First restore test of the database backups (2026-12-15).
 
 Plan and prioritised backlog: [plan.md](plan.md).
