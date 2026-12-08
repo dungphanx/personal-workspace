@@ -42,9 +42,9 @@ Thêm ngày 2026-11-26 sau khi rà trang quản trị và dữ liệu.
 | Ưu tiên | Việc |
 | --- | --- |
 | P1 | [TASK-59](https://github.com/dungphanx/personal-workspace/issues/59) Sao lưu cơ sở dữ liệu hằng tuần và thử khôi phục |
-| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Tiền cọc và số còn nợ của các tiệc đã chốt trên một lịch (đã merge 2026-12-08; còn chờ kiểm tra trên dữ liệu thật) |
+| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Tiền cọc và số còn nợ của các tiệc đã chốt trên một lịch (đã merge 2026-12-08; lên bản chạy thật khi deploy tự động chạy lại ngày 2026-12-12, sau đó kiểm tra trên dữ liệu thật) |
 | P2 | [US-61](https://github.com/dungphanx/personal-workspace/issues/61) Lãi của từng tiệc và từng tháng (sau US-60; đã viết kế hoạch 2026-12-08) |
-| Xong | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Tách worker thành module; thôi commit trang được sinh ra (đã merge 2026-12-08) |
+| P2 | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Tách worker thành module; thôi commit trang được sinh ra (đã merge 2026-12-08; lên bản chạy thật ngày 2026-12-12 cùng US-60) |
 
 ## Rủi ro
 
