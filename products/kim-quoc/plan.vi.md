@@ -2,7 +2,7 @@
 
 # Kim Quốc – kế hoạch
 
-Ghi nhận ngày 2026-11-26. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-12-08. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -37,8 +37,8 @@ Thêm ngày 2026-11-26 sau khi rà trang quản trị.
 
 | Ưu tiên | Việc |
 | --- | --- |
-| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Báo về điện thoại mỗi khi có đơn mới |
-| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Lịch sử khách quay lại và bảo hành sắp hết hạn |
+| P1 | [US-57](https://github.com/dungphanx/personal-workspace/issues/57) Báo về điện thoại mỗi khi có đơn mới (đang review, 2026-12-08) |
+| P2 | [US-58](https://github.com/dungphanx/personal-workspace/issues/58) Lịch sử khách quay lại và bảo hành sắp hết hạn (đang review, 2026-12-08) |
 
 ## Rủi ro
 

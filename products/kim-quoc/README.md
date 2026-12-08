@@ -2,7 +2,7 @@
 
 # Kim Quoc
 
-Website and back office for Kim Quoc, a roller-shutter installation and repair business. Snapshot 2026-11-26.
+Website and back office for Kim Quoc, a roller-shutter installation and repair business. Snapshot 2026-12-08.
 
 - **Stack:** a single Node server with no external libraries and built-in SQLite; runs in Docker.
 - **Status:** live.
@@ -23,8 +23,8 @@ Working process, two hotlines + Facebook, rename to Kim Quoc, one-time-code logi
 
 - Protect the main branch of the code repository.
 - Submit the sitemap to Google Search Console; refresh cached social previews.
-- Phone notification for every new booking (US-57).
-- Returning customers' history and warranties that end soon (US-58).
+- Phone notification for every new booking (US-57): built, in review (2026-12-08).
+- Returning customers' history and warranties that end soon (US-58): built, in review (2026-12-08).
 - First restore test of the database backups (2026-12-15).
 
 Plan and prioritised backlog: [plan.md](plan.md).

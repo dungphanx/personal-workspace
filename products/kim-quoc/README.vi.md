@@ -2,7 +2,7 @@
 
 # Kim Quốc
 
-Website và trang quản lý cho Kim Quốc, cửa hàng lắp đặt và sửa chữa cửa cuốn. Ghi nhận ngày 2026-11-26.
+Website và trang quản lý cho Kim Quốc, cửa hàng lắp đặt và sửa chữa cửa cuốn. Ghi nhận ngày 2026-12-08.
 
 - **Công nghệ:** một server Node không dùng thư viện ngoài, SQLite có sẵn; chạy bằng Docker.
 - **Trạng thái:** đang chạy thật.
@@ -23,8 +23,8 @@ Quy trình làm việc, hai hotline + Facebook, đổi tên thành Kim Quốc, �
 
 - Khóa nhánh main của repo code.
 - Gửi sitemap lên Google Search Console; làm mới preview đã cache trên mạng xã hội.
-- Báo về điện thoại mỗi khi có đơn mới (US-57).
-- Lịch sử khách quay lại và bảo hành sắp hết hạn (US-58).
+- Báo về điện thoại mỗi khi có đơn mới (US-57): đã làm xong, đang review (2026-12-08).
+- Lịch sử khách quay lại và bảo hành sắp hết hạn (US-58): đã làm xong, đang review (2026-12-08).
 - Thử khôi phục bản sao lưu DB lần đầu (2026-12-15).
 
 Kế hoạch và backlog có ưu tiên: [plan.vi.md](plan.vi.md).
