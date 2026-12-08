@@ -19,13 +19,13 @@ Website và trang quản lý cho Hoàng Bảo Kim, dịch vụ tiệc cưới l�
 
 ## Đã giao
 
-Thiết kế lại, SEO, tính tiền công, danh thiếp, domain riêng, ảnh chia sẻ ngang cho Facebook/Zalo, mục hỏi đáp chủ quán tự sửa, trang chủ nhanh hơn trên điện thoại, báo ngay cho công cụ tìm kiếm (IndexNow), đo khách liên hệ theo nguồn, phông chữ tự host và ảnh bìa nhẹ hơn, căn giữa thanh tab trang quản lý, clip quảng bá mới (thêm cảnh nhân công và danh thiếp), test tự động cho worker, header bảo mật (chặn nhúng vào site khác, HSTS), giới hạn 5 yêu cầu báo giá mỗi người trong 10 phút; tất cả đã deploy. Đã merge ngày 2026-12-08: tách worker thành module (TASK-62).
+Thiết kế lại, SEO, tính tiền công, danh thiếp, domain riêng, ảnh chia sẻ ngang cho Facebook/Zalo, mục hỏi đáp chủ quán tự sửa, trang chủ nhanh hơn trên điện thoại, báo ngay cho công cụ tìm kiếm (IndexNow), đo khách liên hệ theo nguồn, phông chữ tự host và ảnh bìa nhẹ hơn, căn giữa thanh tab trang quản lý, clip quảng bá mới (thêm cảnh nhân công và danh thiếp), test tự động cho worker, header bảo mật (chặn nhúng vào site khác, HSTS), giới hạn 5 yêu cầu báo giá mỗi người trong 10 phút; tất cả đã deploy.
 
 ## Việc còn mở
 
 - Quyết định có thêm mã QR vào danh thiếp không.
 - Mỗi tháng xem khách tìm thấy site và liên hệ qua kênh nào (US-47).
 - Sao lưu cơ sở dữ liệu hằng tuần và thử khôi phục (TASK-59).
-- Tiền cọc và số còn nợ của các tiệc đã chốt trên một lịch (US-60): đã merge ngày 2026-12-08, còn chờ kiểm tra trên dữ liệu thật. Sau đó lãi từng tiệc và từng tháng (US-61, đã viết kế hoạch ngày 2026-12-08).
+- Tiền cọc và số còn nợ của các tiệc đã chốt trên một lịch (US-60) và tách worker thành module (TASK-62): cả hai đã merge ngày 2026-12-08, lên bản chạy thật khi deploy tự động chạy lại ngày 2026-12-12; sau đó kiểm tra US-60 trên dữ liệu thật lần đầu. Sau đó lãi từng tiệc và từng tháng (US-61, đã viết kế hoạch ngày 2026-12-08).
 
 Kế hoạch và backlog có ưu tiên: [plan.vi.md](plan.vi.md).

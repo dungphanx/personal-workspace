@@ -42,9 +42,9 @@ Added on 2026-11-26 after reviewing the back office and its data.
 | Priority | Item |
 | --- | --- |
 | P1 | [TASK-59](https://github.com/dungphanx/personal-workspace/issues/59) Weekly database backup and a restore test |
-| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Deposits and balances of confirmed weddings on one calendar (merged 2026-12-08; check on real data pending) |
+| P1 | [US-60](https://github.com/dungphanx/personal-workspace/issues/60) Deposits and balances of confirmed weddings on one calendar (merged 2026-12-08; goes live when automatic deploys resume on 2026-12-12, then a check on real data) |
 | P2 | [US-61](https://github.com/dungphanx/personal-workspace/issues/61) Profit of each wedding and each month (after US-60; plan written 2026-12-08) |
-| Done | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Split the worker into modules; stop committing generated pages (merged 2026-12-08) |
+| P2 | [TASK-62](https://github.com/dungphanx/personal-workspace/issues/62) Split the worker into modules; stop committing generated pages (merged 2026-12-08; goes live on 2026-12-12 with US-60) |
 
 ## Risks
 

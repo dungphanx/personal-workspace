@@ -19,13 +19,13 @@ Website and back office for Hoàng Bảo Kim, a mobile wedding-catering business
 
 ## Delivered
 
-Redesign, SEO, labor tracking, business cards, own domain, landscape share image for Facebook/Zalo, owner-editable FAQ, faster home page on phones, instant search-engine notification (IndexNow), contact tracking by source, self-hosted fonts and lighter cover images, centred back-office tab bar, refreshed promo clip (labor and business-card scenes), automated worker tests, security headers (no embedding in other sites, HSTS), a limit of 5 quote requests per visitor in 10 minutes; all deployed. Merged on 2026-12-08: the worker split into modules (TASK-62).
+Redesign, SEO, labor tracking, business cards, own domain, landscape share image for Facebook/Zalo, owner-editable FAQ, faster home page on phones, instant search-engine notification (IndexNow), contact tracking by source, self-hosted fonts and lighter cover images, centred back-office tab bar, refreshed promo clip (labor and business-card scenes), automated worker tests, security headers (no embedding in other sites, HSTS), a limit of 5 quote requests per visitor in 10 minutes; all deployed.
 
 ## Open items
 
 - Decide whether business cards get a QR code.
 - Monthly view of how customers find the site and get in touch (US-47).
 - Weekly database backup and a restore test (TASK-59).
-- Deposits and balances of confirmed weddings on one calendar (US-60): merged on 2026-12-08, first check on real data pending. Then profit per wedding and per month (US-61, plan written 2026-12-08).
+- Deposits and balances of confirmed weddings on one calendar (US-60) and the worker split into modules (TASK-62): both merged on 2026-12-08 and going live when automatic deploys resume on 2026-12-12; then a first check of US-60 on real data. Then profit per wedding and per month (US-61, plan written 2026-12-08).
 
 Plan and prioritised backlog: [plan.md](plan.md).
