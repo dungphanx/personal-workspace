@@ -2,7 +2,7 @@
 
 # PrintLab – plan
 
-Snapshot 2026-12-08. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
+Snapshot 2026-12-10. Requirements live in the linked issues; this page only orders them. Product page: [README.md](README.md).
 
 ## Vision
 
@@ -31,7 +31,7 @@ PrintLab focuses on content: models, guides, learning material, community posts 
 | Priority | Item |
 | --- | --- |
 | Owner | [US-90](https://github.com/dungphanx/personal-workspace/issues/90) Cut a figure into printable parts that glue back together (released 2026-12-06; waits for the owner's end-to-end print test) |
-| P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) A design service keeps creating and improving printable models on existing hosting, at no cost (48-hour trial done: 41 designs passed the checks) |
+| P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) A design service keeps creating and improving printable models on existing hosting, at no cost (48-hour trial done: 41 designs passed the checks; building blocks and a picture judge merged 2026-12-09, the judge stays off until a trial picks a model) |
 | P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Search engines find and rank guides and collections (all groundwork done; the monthly figure for visits from search is read in early January, then the story closes) |
 
 ### [M1 – Public environment](https://github.com/dungphanx/personal-workspace/milestone/1)

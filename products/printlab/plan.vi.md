@@ -2,7 +2,7 @@
 
 # PrintLab – kế hoạch
 
-Ghi nhận ngày 2026-12-08. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-12-10. Yêu cầu nằm trong các issue được link; trang này chỉ sắp thứ tự. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -31,7 +31,7 @@ PrintLab tập trung vào nội dung: mẫu, hướng dẫn, kiến thức, bài
 | Ưu tiên | Việc |
 | --- | --- |
 | Chủ sở hữu | [US-90](https://github.com/dungphanx/personal-workspace/issues/90) Cắt figure thành các phần in được rồi dán lại (đã ra 2026-12-06; chờ chủ sở hữu in thử trọn vẹn) |
-| P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) Dịch vụ liên tục tự thiết kế và cải tiến mẫu in trên hạ tầng đang có, không tốn phí (đã chạy thử 48 giờ: 41 mẫu qua kiểm tra) |
+| P1 | [US-89](https://github.com/dungphanx/personal-workspace/issues/89) Dịch vụ liên tục tự thiết kế và cải tiến mẫu in trên hạ tầng đang có, không tốn phí (đã chạy thử 48 giờ: 41 mẫu qua kiểm tra; đã merge bộ khối dựng sẵn và giám khảo nhìn ảnh ngày 2026-12-09, giám khảo tạm tắt đến khi lần chạy thử chọn được mô hình) |
 | P1 | [US-76](https://github.com/dungphanx/personal-workspace/issues/76) Máy tìm kiếm tìm thấy và xếp hạng bài hướng dẫn, bộ sưu tập (phần nền đã xong; đầu tháng 1 đọc số liệu lượt khách từ tìm kiếm rồi đóng) |
 
 ### [M1 – Môi trường public](https://github.com/dungphanx/personal-workspace/milestone/1)
