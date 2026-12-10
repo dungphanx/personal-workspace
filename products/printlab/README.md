@@ -2,7 +2,7 @@
 
 # PrintLab
 
-A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-12-08.
+A platform for 3D-printer users: a parametric model library, 3D preview and customisation, STL download, G-code generation, printing over USB or the network, accounts, sharing, comments, stars and a catalogue of popular models. Snapshot 2026-12-10.
 
 ## Architecture
 
@@ -56,7 +56,7 @@ The identity service is product-neutral and is reused by [Evergrove](../evergrov
 
 Since 2026-11-28 PrintLab focuses on content (models, guides, learning material, community posts, search) instead of printer control: the printer makers' own apps already handle printing well. Shipped printer features stay and get fixes, but no new work.
 
-- Now: the owner's end-to-end print test of the figure cutter (US-90); a design service that keeps creating and improving printable models on existing hosting (US-89, 48-hour trial done); the monthly figure for visits from search, readable from early January (US-76).
+- Now: the owner's end-to-end print test of the figure cutter (US-90); a design service that keeps creating and improving printable models on existing hosting (US-89, 48-hour trial done; building blocks and a picture judge merged 2026-12-09); the monthly figure for visits from search, readable from early January (US-76).
 - Next: MyMiniFactory models (US-4).
 - Done since 2026-11-30: "Before you print" summary (US-81), one brand (TASK-77), email confirmation (US-41), collections edited without a code change (US-78), build logs (US-80), which content brings visitors (US-83), monthly digest (US-82), wrist and ankle cuts (US-92), Anycubic printers in the cutter (US-93), a video on how to use the cutter (US-96); the public-environment items (US-66, TASK-42, TASK-3).
 - Later: the cloud environment. Deferred: user-published parametric models (US-33), the mobile app in the stores (US-43).

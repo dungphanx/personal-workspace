@@ -2,7 +2,7 @@
 
 # Hollies – kế hoạch
 
-Ghi nhận ngày 2026-11-30. Backlog chi tiết nằm ở repo riêng (private) của sản phẩm; trang này giữ định hướng ở mức sản phẩm. Trang sản phẩm: [README.vi.md](README.vi.md).
+Ghi nhận ngày 2026-12-10. Backlog chi tiết nằm ở repo riêng (private) của sản phẩm; trang này giữ định hướng ở mức sản phẩm. Trang sản phẩm: [README.vi.md](README.vi.md).
 
 ## Tầm nhìn
 
@@ -27,7 +27,8 @@ Người bạn hằng ngày giúp một người trung thực với thời gian,
 | M2 – Quay lại nhịp | Đổi tên thành Hollies và sửa trải nghiệm, chế độ phục hồi ([US-51](https://github.com/dungphanx/personal-workspace/issues/51)), sao lưu và khôi phục dữ liệu ([US-50](https://github.com/dungphanx/personal-workspace/issues/50)), sửa lỗi nhỏ cho ổn định (đều xong); xác nhận mục tiêu thói quen (chủ sở hữu) | Gần xong |
 | M2b – Thói quen sức khoẻ | Bộ đếm và khoá PIN, so tiến bộ với 4 tuần trước và ghi cân nặng ([US-52](https://github.com/dungphanx/personal-workspace/issues/52)), đưa bộ đếm vào điểm đúng nhịp | Xong |
 | M2c – Nhóm riêng | Tự tạo nhóm thời gian và thói quen, chọn nhóm hiện trên Hôm nay; kiểm tra tự động xanh trở lại | Xong |
-| M3 – App native | Mã định danh app và thông báo thật trên Android và iOS (xong), bản lên kho | Tiếp theo |
+| M2d – Giao diện | Font theo thiết kế, màn Cài đặt đầy đủ chia nhóm và có mục Giới thiệu ([US-108](https://github.com/dungphanx/personal-workspace/issues/108), [US-109](https://github.com/dungphanx/personal-workspace/issues/109)) | Xong |
+| M3 – App native | Mã định danh app và thông báo thật trên Android và iOS (xong), chạy thử trên điện thoại thật, đưa hướng dẫn ra công khai, bản lên kho | Tiếp theo |
 
 ## Rủi ro
 

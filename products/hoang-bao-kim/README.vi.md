@@ -2,7 +2,7 @@
 
 # Hoàng Bảo Kim
 
-Website và trang quản lý cho Hoàng Bảo Kim, dịch vụ tiệc cưới lưu động. Ghi nhận ngày 2026-12-08.
+Website và trang quản lý cho Hoàng Bảo Kim, dịch vụ tiệc cưới lưu động. Ghi nhận ngày 2026-12-10.
 
 - **Công nghệ:** worker serverless kèm cơ sở dữ liệu SQL ở edge; trang tĩnh được build vào worker; web app cài được, có hàng đợi khi mất mạng.
 - **Trạng thái:** đang chạy thật; tự deploy khi nhánh main thay đổi.
@@ -25,7 +25,7 @@ Thiết kế lại, SEO, tính tiền công, danh thiếp, domain riêng, ảnh 
 
 - Mã QR trên danh thiếp (TASK-18): chủ đồng ý; đã làm xong, đang review (2026-12-08).
 - Mỗi tháng xem khách tìm thấy site và liên hệ qua kênh nào (US-47): đã merge phần xem theo tháng (2026-12-08), lên bản chạy thật ngày 2026-12-12; cài Search Console vẫn do chủ làm.
-- Sao lưu cơ sở dữ liệu hằng tuần và thử khôi phục (TASK-59).
+- Sao lưu cơ sở dữ liệu hằng tuần và thử khôi phục (TASK-59): đã cài ngày 2026-12-10; lần chạy tự động đầu tiên 2026-12-13.
 - Tiền cọc và số còn nợ của các tiệc đã chốt trên một lịch (US-60) và tách worker thành module (TASK-62): cả hai đã merge ngày 2026-12-08, lên bản chạy thật khi deploy tự động chạy lại ngày 2026-12-12; sau đó kiểm tra US-60 trên dữ liệu thật lần đầu. Lãi từng tiệc và từng tháng (US-61) cũng đã merge ngày 2026-12-08 và lên bản chạy thật cùng lúc.
 
 Kế hoạch và backlog có ưu tiên: [plan.vi.md](plan.vi.md).
