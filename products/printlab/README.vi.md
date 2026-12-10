@@ -50,6 +50,7 @@ Dịch vụ danh tính không gắn với sản phẩm nào và được [Evergr
 | Trang Giới thiệu và câu trả lời cho trợ lý AI để người ta tìm thấy PrintLab theo tên; ảnh bìa động thành ảnh tĩnh; danh mục tăng lên 710 mẫu thịnh hành | Released 2026-12-05 (website v0.24.0) |
 | Công cụ cắt figure thành các phần in được rồi dán lại, có cắt ở cổ tay, cổ chân và máy Anycubic; mục "Tất cả mẫu" trên menu | Released 2026-12-06 đến 2026-12-07 (website tới v0.28.0) |
 | Quên mật khẩu trên website và trong app điện thoại; giới hạn đăng nhập tính theo từng người truy cập; video một phút hướng dẫn dùng công cụ cắt figure (tiếng Việt có lồng tiếng, tiếng Anh có phụ đề) | Released 2026-12-07 đến 2026-12-08 (website tới v0.31.0, app điện thoại v0.1.1) |
+| Phần máy chủ (API và dịch vụ ảnh) chuyển sang bản Go mới nhất | Released 2026-12-09 (API v0.13.0) |
 | **Môi trường public** (một node cloud nhỏ, Kubernetes, HTTPS tự động, deploy từ image đã release) | Sau này, khi đã có người dùng |
 
 ## Việc còn mở

@@ -50,6 +50,7 @@ The identity service is product-neutral and is reused by [Evergrove](../evergrov
 | About page and answers for AI assistants, so people find PrintLab by name; still covers for animated pictures; catalogue grown to 710 trending models | Released 2026-12-05 (website v0.24.0) |
 | Figure cutter: cuts a figure into printable parts that glue back together, with wrist and ankle cuts and Anycubic printers; "All models" in the menu | Released 2026-12-06 to 2026-12-07 (website up to v0.28.0) |
 | Forgot password on the website and in the mobile app; sign-in limits count each visitor; a one-minute video on how to use the figure cutter (Vietnamese voice-over, English captions) | Released 2026-12-07 to 2026-12-08 (website up to v0.31.0, mobile app v0.1.1) |
+| Server parts (API and image service) moved to the latest Go release | Released 2026-12-09 (API v0.13.0) |
 | **Public environment** (single small cloud node, Kubernetes, automatic HTTPS, deploy from released images) | Later, once there are users |
 
 ## Open items
